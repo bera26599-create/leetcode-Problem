@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/bera26599-create/leetcode-Problem/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/bera26599-create/leetcode-Problem/tree/master/0389-find-the-difference) |
 | [1189-maximum-number-of-balloons](https://github.com/bera26599-create/leetcode-Problem/tree/master/1189-maximum-number-of-balloons) |
+| [1844-replace-all-digits-with-characters](https://github.com/bera26599-create/leetcode-Problem/tree/master/1844-replace-all-digits-with-characters) |
 | [2938-separate-black-and-white-balls](https://github.com/bera26599-create/leetcode-Problem/tree/master/2938-separate-black-and-white-balls) |
 ## Greedy
 |  |
